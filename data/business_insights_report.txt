@@ -1,0 +1,86 @@
+============================================================
+BUSINESS INSIGHTS & CUSTOMER SEGMENTATION REPORT
+============================================================
+
+Total Customers Analyzed: 200
+Optimal Clusters Identified: 5
+
+Clustering Model Evaluation:
+ - K-Means Inertia: 64.76
+ - Silhouette Score: 0.5555
+ - Davies-Bouldin Index: 0.5716
+ - Calinski-Harabasz Index: 252.35
+
+============================================================
+CUSTOMER SEGMENT PROFILES
+============================================================
+
+Cluster ID 0: Standard/Average (Medium Income, Medium Spend)
+--------------------------------------------------
+Customer Count: 81 (40.5% of base)
+Averages:
+ - Age: 42.7 years
+ - Annual Income: $55.3k
+ - Spending Score: 49.5/100
+ - Gender: 59.3% Female, 40.7% Male
+Key Characteristics:
+ Balanced customers representing the largest population density. Reliable and moderate shopping frequency.
+Marketing Strategy Recommendation:
+ Deploy general marketing campaigns, standard discount coupons, newsletter updates, and product bundles.
+--------------------------------------------------
+
+Cluster ID 1: Luxury/Spendthrifts (High Income, High Spend)
+--------------------------------------------------
+Customer Count: 39 (19.5% of base)
+Averages:
+ - Age: 32.7 years
+ - Annual Income: $86.4k
+ - Spending Score: 82.1/100
+ - Gender: 53.8% Female, 46.2% Male
+Key Characteristics:
+ Top-tier customers with strong purchasing power and active shopping habits. Key revenue drivers.
+Marketing Strategy Recommendation:
+ Invite to VIP lists, premium memberships, sneak peeks of new collections, personalized concierges, and high-end services.
+--------------------------------------------------
+
+Cluster ID 2: Careless/Impulsive (Low Income, High Spend)
+--------------------------------------------------
+Customer Count: 22 (11.0% of base)
+Averages:
+ - Age: 25.3 years
+ - Annual Income: $25.7k
+ - Spending Score: 79.4/100
+ - Gender: 59.1% Female, 40.9% Male
+Key Characteristics:
+ Typically younger customers who shop impulsively despite lower income. Highly responsive to fashion trends.
+Marketing Strategy Recommendation:
+ Target with flash sales, student discounts, social media marketing, and buy-now-pay-later (BNPL) schemes.
+--------------------------------------------------
+
+Cluster ID 3: Miser/Conservative (High Income, Low Spend)
+--------------------------------------------------
+Customer Count: 35 (17.5% of base)
+Averages:
+ - Age: 41.1 years
+ - Annual Income: $88.1k
+ - Spending Score: 17.1/100
+ - Gender: 45.7% Female, 54.3% Male
+Key Characteristics:
+ High-income earners who are extremely conservative spenders. Quality-driven but highly price-alert.
+Marketing Strategy Recommendation:
+ Promote long-term value, warranties, customer loyalty points, and cash-back rewards. Pitch investments rather than luxury.
+--------------------------------------------------
+
+Cluster ID 4: Sensible/Careful (Low Income, Low Spend)
+--------------------------------------------------
+Customer Count: 23 (11.5% of base)
+Averages:
+ - Age: 45.2 years
+ - Annual Income: $26.3k
+ - Spending Score: 20.9/100
+ - Gender: 60.9% Female, 39.1% Male
+Key Characteristics:
+ Cautious buyers who are budget-conscious and have low spending propensity.
+Marketing Strategy Recommendation:
+ Focus on essential value products, budget packages, and high-utility items. Avoid premium offers.
+--------------------------------------------------

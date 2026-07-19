@@ -1,17 +1,17 @@
 # Customer Segmentation using Machine Learning 🎯
 
-An end-to-end Machine Learning and Data Visualization project that segments mall customers based on demographic data and purchasing behaviors. This project helps businesses identify target customer groups, optimize marketing campaigns, and design tailored customer retention programs.
+An end-to-end machine learning and data visualization project that segments mall customers using demographic and purchasing behavior data. The goal is to help businesses identify high-value customer groups, improve targeting, and design more effective retention strategies.
 
 ## 📖 Project Overview
-Customer segmentation is the process of partitioning a customer base into distinct, cohesive groups that share similar characteristics. By analyzing purchasing patterns, ages, and incomes, businesses can move away from "one-size-fits-all" marketing and instead focus on target strategies.
+Customer segmentation is the process of dividing a customer base into distinct groups with shared characteristics. By analyzing age, income, and spending score patterns, businesses can move away from generic marketing and adopt more focused, data-driven campaigns.
 
-This repository features:
-- A modular code architecture in Python for data preparation, modeling, and plotting.
-- K-Means, DBSCAN, and Agglomerative Clustering implementation.
-- Automated determination of optimal cluster size ($K$) using Silhouette Analysis and the Elbow Curve.
-- Principal Component Analysis (PCA) for high-dimensional feature visualization.
-- An interactive **Streamlit dashboard** for dynamic segmentation exploration.
-- A fully documented **Jupyter Notebook** tutorial.
+### Key Highlights
+- Modular Python architecture for preprocessing, modeling, and visualization
+- Implementation of K-Means, DBSCAN, and Agglomerative Clustering
+- Automatic cluster-size selection using the Elbow Method and Silhouette Analysis
+- PCA-based dimensionality reduction for interpretable visualization
+- Interactive Streamlit dashboard for exploration and experimentation
+- Fully documented Jupyter notebook walkthrough
 
 ---
 
@@ -83,7 +83,7 @@ The project uses the classic **Mall Customer Segmentation Dataset** containing d
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/Customer-Segmentation.git
+git clone https://github.com/<your-username>/Customer-Segmentation.git
 cd Customer-Segmentation
 ```
 
